@@ -3,63 +3,84 @@
 **Author:** Pratyaksh  
 **Student ID:** BCR23052
 
-This repository contains the source code for the BCA 5th Semester assignment covering Core Java, AWT, Networking, JDBC, and HTML.
+A collection of programs for the BCA 5th Semester assignment. This project demonstrates proficiency in core Java concepts, GUI development with AWT, networking, database connectivity with JDBC, and basic web page design with HTML.
 
 ---
 
-## How to Run the Code
+## Assignment Components
 
-All Java files can be compiled and run from a standard terminal, provided the JDK is installed.
+- **Core Java:** Demonstrates classes, inheritance, arrays, and exception handling.
+- **AWT & Event Handling:** A simple GUI application with interactive components.
+- **Networking:** A client-server application using TCP sockets.
+- **JDBC:** A program to connect to a MySQL database and insert a record.
+- **HTML:** A personal profile page using various HTML tags.
+
+---
+
+## How to Run Each Question
 
 ### Question 1: CoreJavaDemo.java
 
-This program demonstrates inheritance, arrays, and exception handling.
+1.  **Compile the Code:**
+    ```bash
+    javac CoreJavaDemo.java
+    ```
 
-# Compile the code
-javac CoreJavaDemo.java
+2.  **Run the Program:**
+    ```bash
+    java CoreJavaDemo
+    ```
 
-# Run the program
-java CoreJavaDemo
+### Question 2: AWTExample.java
 
-###Question 2: AWTExample.java
-This program creates a simple AWT window with a button and a text field.
+1.  **Compile the Code:**
+    ```bash
+    javac AWTExample.java
+    ```
 
-# Compile the code
-javac AWTExample.java
+2.  **Run the Program:**
+    ```bash
+    java AWTExample
+    ```
 
-# Run the program
-java AWTExample
+### Question 3 (Part A): Networking
 
-###Question 3 (Part A): Networking (TCPServer & TCPClient)
-This requires two separate terminals. Run the server first.
+This requires two separate terminals. The server must be started first.
 
-In Terminal 1:
-# Compile and run the server
-javac TCPServer.java
-java TCPServer
+1.  **Run the Server (in Terminal 1):**
+    ```bash
+    javac TCPServer.java
+    java TCPServer
+    ```
 
-In Terminal 2:
-# Compile and run the client
-javac TCPClient.java
-java TCPClient
+2.  **Run the Client (in Terminal 2):**
+    ```bash
+    javac TCPClient.java
+    java TCPClient
+    ```
 
-###Question 3 (Part B): JDBCInsertDemo.java
-Prerequisites:
+### Question 3 (Part B): JDBC
 
-MySQL Server must be running.
+1.  **Prerequisites:**
+    - Ensure a MySQL server is running.
+    - Create the required database and `students` table.
+    - Place the MySQL Connector/J `.jar` file in the project folder.
 
-A database and a students table must be created.
+2.  **Configure the Code:**
+    - Open `JDBCInsertDemo.java` and update the database URL, username, and password.
 
-The MySQL Connector/J .jar file must be in the same folder.
+3.  **Compile and Run:**
+    - Compile the script:
+      ```bash
+      javac JDBCInsertDemo.java
+      ```
+    - Run using the classpath flag to include the driver:
+      ```bash
+      # Note: Replace the .jar filename with your version
+      java -cp ".;mysql-connector-j-8.0.33.jar" JDBCInsertDemo
+      ```
 
-Note: Update the database URL, username, and password in the .java file before running.
+### Question 4: profile.html
 
-# Compile the code
-javac JDBCInsertDemo.java
-
-# Run with the MySQL driver in the classpath
-# (Replace the .jar filename with your actual driver file)
-java -cp ".;mysql-connector-j-8.0.33.jar" JDBCInsertDemo
-
-###Question 4: profile.html
-This is a static HTML page. It can be opened directly in any web browser. Simply double-click the profile.html file.
+- This is a static web page.
+- Simply open the `profile.html` file in any web browser to view it.
